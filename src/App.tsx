@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Search, Music2, Heart, RefreshCw, CircleHelp, ExternalLink, Disc3, Check, AlertCircle, Plus, X, Send } from "lucide-react";
+import { parseFckCensorList } from "./catalog";
 
 type Track = { id: string; artist: string; title: string; cleanTitle: string; originalUrl?: string; cleanUrl?: string; source?: string };
 const DEMO: Track[] = [
